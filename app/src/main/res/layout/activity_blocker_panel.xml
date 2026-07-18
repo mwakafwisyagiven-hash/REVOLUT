@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F9FA">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@android:color/transparent"
+        app:elevation="0dp">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar_blocker"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            app:title="BLOCKER COMMAND"
+            app:titleCentered="true"
+            app:titleTextColor="@color/primary_blue" />
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#E0E0E0" />
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Manual Command Console -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                app:cardBackgroundColor="#1C1C1E"
+                app:cardCornerRadius="12dp">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="12dp">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="ROOT@BLOCKER:~# MANUAL_CMD"
+                        android:textColor="#00FF00"
+                        android:textSize="12sp"
+                        android:fontFamily="monospace" />
+
+                    <TextView
+                        android:id="@+id/txt_cmd_output"
+                        android:layout_width="match_parent"
+                        android:layout_height="100dp"
+                        android:layout_marginTop="8dp"
+                        android:background="#000000"
+                        android:padding="8dp"
+                        android:text="System initialized...\nWaiting for command..."
+                        android:textColor="#00FF00"
+                        android:textSize="10sp"
+                        android:fontFamily="monospace"
+                        android:scrollbars="vertical" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:orientation="horizontal">
+                        <EditText
+                            android:id="@+id/input_manual_cmd"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:background="@null"
+                            android:hint="Enter command..."
+                            android:textColor="#00FF00"
+                            android:textColorHint="#44FF44"
+                            android:textSize="14sp"
+                            android:fontFamily="monospace"
+                            android:inputType="text" />
+                        <ImageButton
+                            android:id="@+id/btn_send_cmd"
+                            android:layout_width="40dp"
+                            android:layout_height="40dp"
+                            android:src="@drawable/ic_send"
+                            android:background="?attr/selectableItemBackgroundBorderless"
+                            app:tint="#00FF00" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- System Status -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                app:cardBackgroundColor="@color/primary_blue"
+                app:cardCornerRadius="16dp">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="System Shield Active"
+                        android:textColor="@android:color/white"
+                        android:textSize="18sp"
+                        android:textStyle="bold" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="All systems operational. No threats detected."
+                        android:textColor="#CCFFFFFF"
+                        android:textSize="14sp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Spam & Notification -->
+                <include
+                    layout="@layout/item_blocker_card"
+                    android:id="@+id/card_spam_control" />
+
+                <!-- Security Protection -->
+                <include
+                    layout="@layout/item_blocker_card"
+                    android:id="@+id/card_security_protection" />
+
+                <!-- Parental Control -->
+                <include
+                    layout="@layout/item_blocker_card"
+                    android:id="@+id/card_parental_control" />
+
+                <!-- Account Management -->
+                <include
+                    layout="@layout/item_blocker_card"
+                    android:id="@+id/card_account_mgmt" />
+
+                <!-- App Usage Control -->
+                <include
+                    layout="@layout/item_blocker_card"
+                    android:id="@+id/card_app_usage" />
+
+                <!-- Location/Region Control -->
+                <include
+                    layout="@layout/item_blocker_card"
+                    android:id="@+id/card_location_control" />
+
+                <!-- Fraud Prevention -->
+                <include
+                    layout="@layout/item_blocker_card"
+                    android:id="@+id/card_fraud_prevention" />
+
+                <!-- Performance Control -->
+                <include
+                    layout="@layout/item_blocker_card"
+                    android:id="@+id/card_performance_control" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

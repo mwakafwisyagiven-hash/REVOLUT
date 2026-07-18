@@ -1,0 +1,76 @@
+<resources>
+    <string name="world_wide_currency_exchange">صرف العملات على مستوى العالم</string>
+    <string name="splash_tagline">آمن · سريع · عالمي</string>
+    <string name="login_title">تسجيل الدخول</string>
+    <string name="register_title">إنشاء حساب</string>
+    <string name="username">اسم المستخدم</string>
+    <string name="first_name">الاسم الأول</string>
+    <string name="middle_name">الاسم الأوسط</string>
+    <string name="last_name">اسم العائلة</string>
+    <string name="password">كلمة المرور</string>
+    <string name="phone_number">رقم الهاتف</string>
+    <string name="country">البلد</string>
+    <string name="language">اللغة</string>
+    <string name="visa_or_passport_optional">تأشيرة أو جواز سفر (اختياري)</string>
+    <string name="login">دخول</string>
+    <string name="forgot_password">نسيت كلمة المرور؟</string>
+    <string name="no_account_register">لا حساب؟ سجّل</string>
+    <string name="have_account_login">لديك حساب؟ سجّل الدخول</string>
+    <string name="email">البريد الإلكتروني</string>
+    <string name="confirm_password">تأكيد كلمة المرور</string>
+    <string name="register">تسجيل</string>
+    <string name="reset_password">إعادة تعيين كلمة المرور</string>
+    <string name="new_password">كلمة مرور جديدة</string>
+    <string name="welcome_user">مرحباً، %1$s</string>
+    <string name="error_fill_all">يرجى ملء جميع الحقول المطلوبة.</string>
+    <string name="error_password_short">يجب أن تكون كلمة المرور 4 أحرف على الأقل.</string>
+    <string name="error_country">اختر بلداً.</string>
+    <string name="error_language">اختر لغة.</string>
+    <string name="error_passwords_match">كلمتا المرور غير متطابقتين.</string>
+    <string name="error_email">أدخل بريداً إلكترونياً صالحاً.</string>
+    <string name="reset_demo">تم تحديث كلمة المرور (تجريبي — لا خادم).</string>
+    <string name="register_success">تم إنشاء الحساب. يمكنك تسجيل الدخول.</string>
+    <string name="navigation_drawer_open">افتح درج التنقل</string>
+    <string name="navigation_drawer_close">أغلق درج التنقل</string>
+    <string name="insurance_label_control_no">رقم التحكم</string>
+    <string name="insurance_label_phone_no">رقم الهاتف</string>
+    <string name="insurance_label_reference">المرجع</string>
+    <string name="insurance_desc_check">تم بنجاح</string>
+    <string name="insurance_placeholder_insurer">شركة التأمين</string>
+    <string name="insurance_placeholder_phone">٠٧٠٠٠٠٠٠٠٠</string>
+    <string name="insurance_placeholder_control">٩٩٠٠٠٠٠٠٠٠</string>
+    <string name="insurance_placeholder_ref">دفع التأمين</string>
+    <string name="global_markets_title">الأسواق العالمية</string>
+    <string name="view_all_currencies">شاهد جميع العملات العالمية الـ 50+</string>
+
+    <!-- Banking Knowledge Hub -->
+    <string name="knowledge_hub_title">مركز المعرفة المصرفية</string>
+    <string name="knowledge_hub_subtitle">أتقن إدارة شؤونك المالية مع أدلة خبرائنا</string>
+    <string name="knowledge_cat_account">إدارة الحساب</string>
+    <string name="knowledge_cat_transfer">تحويل الأموال</string>
+    <string name="knowledge_cat_bills">دفع الفواتير</string>
+    <string name="knowledge_cat_savings">الادخار والاستثمار</string>
+    <string name="knowledge_cat_security">الأمن والخصوصية</string>
+    <string name="knowledge_cat_intl">التحويلات الدولية</string>
+
+    <string name="knowledge_desc_account">تعرف على كيفية فتح حساباتك المصرفية وإدارتها وتحسينها لتحقيق أقصى قدر من الكفاءة.</string>
+    <string name="knowledge_desc_transfer">طرق سريعة وآمنة لنقل الأموال بين الحسابات وإلى الآخرين.</string>
+    <string name="knowledge_desc_bills">لا تفوت أي موعد نهائي. قم بإعداد دفعات تلقائية للمرافق والخدمات.</string>
+    <string name="knowledge_desc_savings">استكشف طرقاً مختلفة لتنمية ثروتك من خلال الخزائن واستثمارات السوق.</string>
+    <string name="knowledge_desc_security">أفضل الممارسات للحفاظ على أمان بياناتك المالية ومعاملاتك من الاحتيال.</string>
+    <string name="knowledge_desc_intl">افهم أسعار الصرف وبروتوكولات التحويل العالمي للخدمات المصرفية الدولية السلسة.</string>
+
+    <string name="hub_security_title">الأمن والخصوصية</string>
+    <string name="hub_security_desc">أفضل الممارسات للحفاظ على أمان بياناتك المالية من الاحتيال.</string>
+    <string name="hub_transfer_title">تحويل الأموال</string>
+    <string name="hub_transfer_desc">طرق سريعة وآمنة لنقل الأموال بين الحسابات.</string>
+    <string name="hub_global_title">التحويلات الدولية</string>
+    <string name="hub_global_desc">افهم أسعار الصرف وبروتوكولات التحويل العالمي.</string>
+
+    <string name="hub_security_full_content">للحفاظ على أمان حسابك، استخدم دائماً المصادقة البيومترية، ولا تشارك أبداً رمز OTP الخاص بك، وقم بتمكين تنبيهات المعاملات. يضمن تشفير 256 بت لدينا بقاء بياناتك خاصة وآمنة في جميع الأوقات.</string>
+    <string name="hub_transfer_full_content">يمكنك تحويل الأموال فوراً بين حسابات Revolut أو إلى حسابات بنكية خارجية. استخدم ميزة \'التحويلات المجدولة\' لأتمتة مدفوعاتك المتكررة ولا تفوت أي موعد استحقاق.</string>
+    <string name="hub_global_full_content">إرسال الأموال إلى الخارج أمر سهل. نحن نستخدم أسعار صرف متوسط السوق لضمان حصولك على أفضل قيمة. تصل التحويلات عادةً خلال دقائق إلى يومي عمل حسب بلد الوجهة.</string>
+    <string name="hub_account_full_content">قم بإدارة إعدادات حسابك، وتحديث تفاصيلك الشخصية، وتكوين ميزات الأمان مثل القياسات الحيوية والمصادقة ثنائية العامل من قسم الملف الشخصي. ابقَ على اطلاع بإشعارات في الوقت الفعلي لكل معاملة.</string>
+    <string name="hub_bills_full_content">ادفع فواتير المرافق والفواتير الحكومية (LUKU، الماء) والمزيد مباشرة من محفظتك. استخدم أرقام التحكم للمدفوعات الحكومية أو ادفع عبر مزودي الخدمة المتكاملين لدينا للمعالجة الفورية.</string>
+    <string name="hub_savings_full_content">نمِّ ثروتك مع ميزة الخزائن (Vaults) الخاصة بنا. خصص الفكة المتبقية مع \'Round-up\' أو أنشئ أهدافاً محددة لمدخراتك. تساعدك رؤى السوق لدينا على اتخاذ قرارات مدروسة بشأن الأسهم واستثمارات العملات الرقمية.</string>
+</resources>

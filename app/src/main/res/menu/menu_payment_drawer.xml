@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/ic_home"
+            android:title="@string/nav_home" />
+        <item
+            android:id="@+id/nav_currencies"
+            android:icon="@drawable/ic_currencies"
+            android:title="@string/nav_currencies" />
+        <item
+            android:id="@+id/nav_news"
+            android:icon="@drawable/ic_news"
+            android:title="@string/nav_news" />
+        <item
+            android:id="@+id/nav_profile"
+            android:icon="@drawable/ic_profile"
+            android:title="@string/nav_profile" />
+    </group>
+
+    <item android:title="@string/drawer_payment_title">
+        <menu>
+            <item
+                android:id="@+id/nav_pay_bill"
+                android:icon="@drawable/ic_pay_bill"
+                android:title="@string/pay_bill" />
+            <item
+                android:id="@+id/nav_pay_product"
+                android:icon="@drawable/ic_pay_product"
+                android:title="@string/pay_product" />
+            <item
+                android:id="@+id/nav_pay_flight"
+                android:icon="@drawable/ic_pay_flight"
+                android:title="@string/pay_flight" />
+            <item
+                android:id="@+id/nav_pay_hotel"
+                android:icon="@drawable/ic_pay_hotel"
+                android:title="@string/pay_hotel" />
+        </menu>
+    </item>
+
+    <item android:title="Miamala &amp; Ripoti">
+        <menu>
+            <item
+                android:id="@+id/nav_report"
+                android:icon="@drawable/ic_report"
+                android:title="Ripoti na Historia" />
+        </menu>
+    </item>
+</menu>

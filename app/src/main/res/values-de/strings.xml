@@ -1,0 +1,76 @@
+<resources>
+    <string name="world_wide_currency_exchange">Weltweiter Währungsaustausch</string>
+    <string name="splash_tagline">Sicher · Schnell · Global</string>
+    <string name="login_title">Anmelden</string>
+    <string name="register_title">Konto erstellen</string>
+    <string name="username">Benutzername</string>
+    <string name="first_name">Vorname</string>
+    <string name="middle_name">Zweiter Vorname</string>
+    <string name="last_name">Nachname</string>
+    <string name="password">Passwort</string>
+    <string name="phone_number">Telefonnummer</string>
+    <string name="country">Land</string>
+    <string name="language">Sprache</string>
+    <string name="visa_or_passport_optional">Visum oder Reisepass (optional)</string>
+    <string name="login">Einloggen</string>
+    <string name="forgot_password">Passwort vergessen?</string>
+    <string name="no_account_register">Kein Konto? Registrieren</string>
+    <string name="have_account_login">Bereits ein Konto? Anmelden</string>
+    <string name="email">E-Mail</string>
+    <string name="confirm_password">Passwort bestätigen</string>
+    <string name="register">Registrieren</string>
+    <string name="reset_password">Passwort zurücksetzen</string>
+    <string name="new_password">Neues Passwort</string>
+    <string name="welcome_user">Willkommen, %1$s</string>
+    <string name="error_fill_all">Bitte alle Pflichtfelder ausfüllen.</string>
+    <string name="error_password_short">Passwort mindestens 4 Zeichen.</string>
+    <string name="error_country">Land wählen.</string>
+    <string name="error_language">Sprache wählen.</string>
+    <string name="error_passwords_match">Passwörter stimmen nicht überein.</string>
+    <string name="error_email">Gültige E-Mail eingeben.</string>
+    <string name="reset_demo">Passwort aktualisiert (Demo — kein Server).</string>
+    <string name="register_success">Konto erstellt. Sie können sich anmelden.</string>
+    <string name="navigation_drawer_open">Navigationsmenü öffnen</string>
+    <string name="navigation_drawer_close">Navigationsmenü schließen</string>
+    <string name="insurance_label_control_no">KONTROLLNUMMER</string>
+    <string name="insurance_label_phone_no">TELEFONNUMMER</string>
+    <string name="insurance_label_reference">REFERENZ</string>
+    <string name="insurance_desc_check">Erfolgreich</string>
+    <string name="insurance_placeholder_insurer">VERSICHERER</string>
+    <string name="insurance_placeholder_phone">0700000000</string>
+    <string name="insurance_placeholder_control">9900000000</string>
+    <string name="insurance_placeholder_ref">Versicherungszahlung</string>
+    <string name="global_markets_title">Globale Märkte</string>
+    <string name="view_all_currencies">Alle 50+ globalen Währungen ansehen</string>
+
+    <!-- Banking Knowledge Hub -->
+    <string name="knowledge_hub_title">Banking Wissenszentrum</string>
+    <string name="knowledge_hub_subtitle">Meistern Sie Ihre Finanzen mit unseren Experten-Guides</string>
+    <string name="knowledge_cat_account">Kontoverwaltung</string>
+    <string name="knowledge_cat_transfer">Geldüberweisung</string>
+    <string name="knowledge_cat_bills">Rechnungszahlung</string>
+    <string name="knowledge_cat_savings">Sparen &amp; Investitionen</string>
+    <string name="knowledge_cat_security">Sicherheit &amp; Datenschutz</string>
+    <string name="knowledge_cat_intl">Internationale Überweisungen</string>
+
+    <string name="knowledge_desc_account">Erfahren Sie, wie Sie Ihre Bankkonten eröffnen, verwalten und für maximale Effizienz optimieren.</string>
+    <string name="knowledge_desc_transfer">Schnelle und sichere Wege, um Geld zwischen Konten und an andere Personen zu bewegen.</string>
+    <string name="knowledge_desc_bills">Verpassen Sie nie wieder eine Frist. Richten Sie automatisierte Zahlungen für Versorger und Dienste ein.</string>
+    <string name="knowledge_desc_savings">Entdecken Sie verschiedene Möglichkeiten, Ihr Vermögen durch Tresore und Marktinvestitionen zu vergrößern.</string>
+    <string name="knowledge_desc_security">Best Practices, um Ihre Finanzdaten und Transaktionen vor Betrug zu schützen.</string>
+    <string name="knowledge_desc_intl">Verstehen Sie Wechselkurse und globale Überweisungsprotokolle für nahtloses internationales Banking.</string>
+
+    <string name="hub_security_title">Sicherheit &amp; Datenschutz</string>
+    <string name="hub_security_desc">Best Practices, um Ihre Finanzdaten vor Betrug zu schützen.</string>
+    <string name="hub_transfer_title">Geldüberweisung</string>
+    <string name="hub_transfer_desc">Schnelle und sichere Wege, um Geld zwischen Konten zu bewegen.</string>
+    <string name="hub_global_title">Internationale Überweisungen</string>
+    <string name="hub_global_desc">Verstehen Sie Wechselkurse und globale Überweisungsprotokolle.</string>
+
+    <string name="hub_security_full_content">Um Ihr Konto sicher zu halten, verwenden Sie immer die biometrische Authentifizierung, teilen Sie niemals Ihr OTP und aktivieren Sie Transaktionsbenachrichtigungen. Unsere 256-Bit-Verschlüsselung sorgt dafür, dass Ihre Daten jederzeit privat und sicher bleiben.</string>
+    <string name="hub_transfer_full_content">Sie können Gelder sofort zwischen Revolut-Konten oder auf externe Bankkonten überweisen. Nutzen Sie unsere Funktion \'Geplante Überweisungen\', um Ihre wiederkehrenden Zahlungen zu automatisieren und nie einen Fälligkeitstermin zu verpassen.</string>
+    <string name="hub_global_full_content">Geld ins Ausland zu senden ist einfach. Wir verwenden Devisenmittelkurse, um sicherzustellen, dass Sie den besten Wert erhalten. Überweisungen kommen in der Regel innerhalb von Minuten bis zu 2 Werktagen an, abhängig vom Zielland.</string>
+    <string name="hub_account_full_content">Verwalten Sie Ihre Kontoeinstellungen, aktualisieren Sie Ihre persönlichen Daten und konfigurieren Sie Sicherheitsmerkmale wie Biometrie und Zwei-Faktor-Authentifizierung im Profilbereich. Bleiben Sie mit Echtzeit-Benachrichtigungen für jede Transaktion auf dem Laufenden.</string>
+    <string name="hub_bills_full_content">Bezahlen Sie Ihre Nebenkosten, staatlichen Rechnungen (LUKU, Wasser) und mehr direkt aus Ihrer Brieftasche. Verwenden Sie Kontrollnummern für staatliche Zahlungen oder zahlen Sie über unsere integrierten Dienstleister für eine sofortige Bearbeitung.</string>
+    <string name="hub_savings_full_content">Vermehren Sie Ihr Vermögen mit unserer Vaults-Funktion. Legen Sie Kleingeld mit \'Round-up\' beiseite oder erstellen Sie spezifische Ziele für Ihre Ersparnisse. Unsere Markteinblicke helfen Ihnen, fundierte Entscheidungen über Aktien- und Krypto-Investitionen zu treffen.</string>
+</resources>

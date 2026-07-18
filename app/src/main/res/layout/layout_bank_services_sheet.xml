@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_bottom_sheet">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <View
+            android:layout_width="40dp"
+            android:layout_height="4dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="20dp"
+            android:background="#40FFFFFF" />
+
+        <!-- Simplified Header -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp">
+
+            <ImageView
+                android:id="@+id/sheet_bank_icon"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/ic_bank"
+                app:tint="@color/white" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="16dp"
+                android:layout_toEndOf="@id/sheet_bank_icon"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/sheet_bank_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Bank Name"
+                    android:textColor="@color/white"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/detail_account_number"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="A/C: 0152 **** ****"
+                    android:textColor="#B3FFFFFF"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/sheet_bank_balance"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:text="TSh 0.00"
+                android:textColor="@color/white"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+        </RelativeLayout>
+
+        <!-- Internal Service Card (The "Original" Simplified Layout) -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/virtual_card_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardBackgroundColor="@color/card_dark_secondary"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="0dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:id="@+id/label_salio"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="HUDUMA ZA BENKI"
+                    android:textColor="#B3FFFFFF"
+                    android:textSize="11sp"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.1"/>
+
+                <GridLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:columnCount="4">
+
+                    <LinearLayout android:id="@+id/btn_sheet_send" style="@style/BankActionItem"
+                        android:background="@drawable/bg_bank_action_green"
+                        android:padding="8dp">
+                        <ImageView android:layout_width="28dp" android:layout_height="28dp" android:src="@drawable/ic_swap_currency" app:tint="#FFFFFF" />
+                        <TextView style="@style/BankActionText" android:text="Tuma" android:textColor="#FFFFFF" android:textStyle="bold" />
+                    </LinearLayout>
+
+                    <LinearLayout android:id="@+id/btn_sheet_airtime" style="@style/BankActionItem">
+                        <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_phone" app:tint="@color/white" />
+                        <TextView style="@style/BankActionText" android:text="Vocha" />
+                    </LinearLayout>
+
+                    <LinearLayout android:id="@+id/btn_sheet_pay" style="@style/BankActionItem">
+                        <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_pay_bill" app:tint="@color/white" />
+                        <TextView style="@style/BankActionText" android:text="Bili" />
+                    </LinearLayout>
+
+                    <LinearLayout android:id="@+id/btn_sheet_deposit" style="@style/BankActionItem"
+                        android:background="@drawable/bg_bank_action_blue"
+                        android:padding="8dp">
+                        <ImageView android:layout_width="28dp" android:layout_height="28dp" android:src="@drawable/ic_money" app:tint="#FFFFFF" />
+                        <TextView style="@style/BankActionText" android:text="Weka" android:textColor="#FFFFFF" android:textStyle="bold" />
+                    </LinearLayout>
+
+                    <LinearLayout android:id="@+id/btn_sheet_withdraw" style="@style/BankActionItem">
+                        <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_swap_currency" app:tint="@color/white" />
+                        <TextView style="@style/BankActionText" android:text="Toa" />
+                    </LinearLayout>
+
+                    <LinearLayout android:id="@+id/btn_sheet_transfer_banks" style="@style/BankActionItem">
+                        <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_bank" app:tint="@color/white" />
+                        <TextView style="@style/BankActionText" android:text="Benki" />
+                    </LinearLayout>
+
+                    <LinearLayout android:id="@+id/btn_sheet_loans" style="@style/BankActionItem">
+                        <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_pay_insurance" app:tint="#FFC107" />
+                        <TextView style="@style/BankActionText" android:text="Mikopo" android:textColor="#FFC107" />
+                    </LinearLayout>
+
+                    <LinearLayout android:id="@+id/btn_sheet_cards" style="@style/BankActionItem">
+                        <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_lock" app:tint="@color/white" />
+                        <TextView style="@style/BankActionText" android:text="Kadi" />
+                    </LinearLayout>
+
+                    <LinearLayout android:id="@+id/btn_sheet_full_history" style="@style/BankActionItem">
+                        <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_news" app:tint="@color/white" />
+                        <TextView style="@style/BankActionText" android:text="Historia" />
+                    </LinearLayout>
+
+                    <LinearLayout android:id="@+id/btn_sheet_atm_token" style="@style/BankActionItem">
+                        <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_money" app:tint="@color/white" />
+                        <TextView style="@style/BankActionText" android:text="ATM" />
+                    </LinearLayout>
+
+                </GridLayout>
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Secondary Controls -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="vertical">
+
+            <RelativeLayout
+                android:id="@+id/btn_freeze_card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackground"
+                android:paddingVertical="12dp">
+                <ImageView
+                    android:id="@+id/icon_freeze"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:src="@drawable/ic_lock"
+                    app:tint="@color/white" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:layout_toEndOf="@id/icon_freeze"
+                    android:text="Gandisha Kadi"
+                    android:textColor="@color/white"
+                    android:textSize="14sp" />
+                <com.google.android.material.switchmaterial.SwitchMaterial
+                    android:id="@+id/switch_freeze"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true" />
+            </RelativeLayout>
+
+            <View style="@style/DividerStyle" />
+
+            <LinearLayout
+                android:id="@+id/btn_sheet_download_statement"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackground"
+                android:paddingVertical="12dp"
+                android:orientation="horizontal">
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:src="@drawable/ic_pay_flight"
+                    app:tint="@color/white" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:text="Pakua Taarifa (Statement)"
+                    android:textColor="@color/white"
+                    android:textSize="14sp" />
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_sheet_close"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="12dp"
+            android:text="Funga"
+            android:textColor="#B3FFFFFF"
+            app:cornerRadius="16dp" />
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

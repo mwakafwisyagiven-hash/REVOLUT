@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "87316964898",
+    "project_id": "revolut-cb364",
+    "storage_bucket": "revolut-cb364.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:87316964898:android:5820d2adfc313f6c248c7b",
+        "android_client_info": {
+          "package_name": "com.example.revolut"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDALxDTcjxOhOtL0zgq9YBIZMWFtrQ_90w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,334 @@
+<resources>
+    <string name="app_name">Revolut</string>
+    <string name="world_wide_currency_exchange">World Wide Currency Exchange</string>
+    <string name="splash_tagline">Secure · Fast · Global</string>
+    <string name="login_title">Sign in</string>
+    <string name="register_title">Create account</string>
+    <string name="username">Username</string>
+    <string name="first_name">First name</string>
+    <string name="middle_name">Middle name</string>
+    <string name="last_name">Last name</string>
+    <string name="password">Password</string>
+    <string name="phone_number">Phone number</string>
+    <string name="country">Country</string>
+    <string name="language">Language</string>
+    <string name="visa_or_passport_optional">Visa or passport (optional)</string>
+    <string name="login">Log in</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="no_account_register">No account? Register</string>
+    <string name="have_account_login">Already have an account? Log in</string>
+    <string name="email">Email</string>
+    <string name="confirm_password">Confirm password</string>
+    <string name="register">Register</string>
+    <string name="reset_password">Reset password</string>
+    <string name="new_password">New password</string>
+    <string name="welcome_user">Welcome, %1$s</string>
+    <string name="error_fill_all">Please fill all required fields.</string>
+    <string name="error_password_short">Password lazima iwe na herufi 4 pekee.</string>
+    <string name="error_country">Select a country.</string>
+    <string name="error_language">Select a language.</string>
+    <string name="error_passwords_match">Passwords do not match.</string>
+    <string name="error_email">Enter a valid email.</string>
+    <string name="reset_demo">Password updated (demo — no server).</string>
+    <string name="register_success">Account created. You can log in.</string>
+
+    <string name="transactions_title">Transactions</string>
+    <string name="amount_hint">Enter amount</string>
+    <string name="tzs_amount_title">Tanzanian Shilling (TZS)</string>
+    <string name="amount_in_currency">Amount (%1$s)</string>
+    <string name="tzs_formatted_preview">TSh %1$s</string>
+    <string name="tzs_preview_empty">TSh 0.00</string>
+    <string name="channels_title">Banks &amp; mobile</string>
+    <string name="bank_nmb">NMBhalisi</string>
+    <string name="bank_crdb">CRDB SimBanking</string>
+    <string name="bank_exim">EXIM Bank</string>
+    <string name="bank_nbc">NBC Bank</string>
+    <string name="bank_absa">ABSA Bank</string>
+    <string name="bank_stanbic">Stanbic Bank</string>
+    <string name="bank_equity">Equity Bank</string>
+    <string name="bank_kcb">KCB Bank</string>
+    <string name="bank_dtb">DTB Bank</string>
+    <string name="bank_im">I&amp;M Bank</string>
+    <string name="bank_mpesa">M-Pesa</string>
+    <string name="bank_tigo">Tigo Pesa</string>
+    <string name="bank_airtel">Airtel Money</string>
+    <string name="bank_halopesa">HaloPesa</string>
+    <string name="bank_azam">AzamPesa</string>
+    <string name="bank_phone">Phone / mobile money</string>
+    <string name="bank_phone_short">PHONE</string>
+    <string name="deposit">Deposit</string>
+    <string name="withdraw">Withdraw</string>
+    <string name="converter_title">Currency converter</string>
+    <string name="converter_uses_top">Uses the amount you entered above.</string>
+    <string name="from_currency">From</string>
+    <string name="to_currency">To</string>
+    <string name="swap_currencies">Swap</string>
+    <string name="pick_from_currency">Convert from</string>
+    <string name="pick_to_currency">Convert to</string>
+    <string name="convert">Convert</string>
+    <string name="convert_result_label">Result</string>
+    <string name="convert_result_value">%1$s</string>
+    <string name="rate_note">Demo rates for display only.</string>
+    <string name="same_currency">Same currency — amount unchanged.</string>
+    <string name="converter_amount_echo">Amount to convert: %1$s</string>
+    <string name="convert_result_placeholder">—</string>
+    <string name="bank_equiv_tzs_line">≈ %1$s (TZS for banks)</string>
+    <string name="error_amount">Enter a valid amount.</string>
+    <string name="demo_deposit">Demo: deposit %1$s via %2$s</string>
+    <string name="demo_withdraw">Demo: withdraw %1$s via %2$s</string>
+    <string name="bottom_nav_label">Quick channels</string>
+    <string name="insurance_sheet_title">Insurance payment</string>
+    <string name="insurance_sheet_hint">Fill in insurance details below.</string>
+    <string name="insurance_name_hint">Insurance company name</string>
+    <string name="control_number_hint">Control number</string>
+    <string name="policy_number_hint">Policy number</string>
+    <string name="insurance_phone_hint">Phone number</string>
+    <string name="insurance_amount_hint">Amount</string>
+    <string name="reference_note_hint">Reference note (optional)</string>
+    <string name="pay_insurance">Pay insurance</string>
+    <string name="drawer_payment_title">Payments</string>
+    <string name="drawer_payment_subtitle">Choose what you want to pay</string>
+    <string name="pay_bill">Pay bill</string>
+    <string name="pay_product">Pay product</string>
+    <string name="pay_flight">Pay flight</string>
+    <string name="pay_hotel">Pay hotel</string>
+    <string name="payment_details_hint">Fill in the details to proceed</string>
+    <string name="select_service">Select Service</string>
+    <string name="reference_account_hint">Reference / Account Number</string>
+    <string name="confirm_payment">Confirm Payment</string>
+    <string name="payment_success_title">Payment Successful</string>
+    <string name="payment_success_msg">Your payment of %1$s for %2$s has been processed successfully.</string>
+    <string name="bottom_bima">Bima</string>
+    <string name="insurance_paid_success">Malipo ya bima yametumwa (demo).</string>
+    <string name="insurance_paid_title">Malipo Yamefanikiwa</string>
+    <string name="download_certificate">Pakua Cheti cha Bima</string>
+    <string name="insurance_label_policy_no">POLICY NUMBER</string>
+    <string name="insurance_label_valid_until">VALID UNTIL</string>
+    <string name="insurance_default_type">Motor Insurance - NHIF</string>
+    <string name="error_fill_all_sw">Tafadhali jaza taarifa zote</string>
+    <string name="insurance_downloading">Inapakua Cheti...</string>
+    <string name="insurance_prefix_policy">POL-</string>
+    <string name="insurance_expiry_demo">06/2027</string>
+    <string name="insurance_label_control_no">CONTROL NUMBER</string>
+    <string name="insurance_label_phone_no">PHONE NUMBER</string>
+    <string name="insurance_label_reference">REFERENCE</string>
+    <string name="insurance_desc_check">Success</string>
+    <string name="insurance_placeholder_insurer">INSURER</string>
+    <string name="insurance_placeholder_phone">0700000000</string>
+    <string name="insurance_placeholder_control">9900000000</string>
+    <string name="insurance_placeholder_ref">Insurance Payment</string>
+    <string name="error_required">Hii sehemu inahitajika.</string>
+    <string name="error_phone">Weka namba ya simu sahihi.</string>
+    <string name="error_amount_positive">Weka kiasi sahihi (&gt; 0).</string>
+    <string name="nav_hide">Ficha navigation</string>
+    <string name="nav_show">Onyesha navigation</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="budgeting_option">Budgeting</string>
+    <string name="analytics_option">Analytics</string>
+    <string name="international_transfer_title">International Money Transfer</string>
+    <string name="international_transfer_desc">Send money abroad securely</string>
+    <string name="international_transfer_button">Start Transfer</string>
+    <string name="source_bank">Source Bank</string>
+    <string name="recipient_name">Recipient Name</string>
+    <string name="recipient_country">Destination Country</string>
+    <string name="destination_country">Destination Country</string>
+    <string name="recipient_account">Account Number / Phone</string>
+    <string name="transfer_amount">Amount (TSh)</string>
+    <string name="transfer_reference">Reference (Optional)</string>
+    <string name="transfer_send">Send Money</string>
+    <string name="transfer_cancel">Cancel</string>
+    <string name="transfer_success">International transfer sent (demo).\n%1$s • %2$s\nTSh %3$s from %4$s</string>
+    <string name="success_congrats">Hongera!</string>
+    <string name="success_sent_msg">Pesa imetumwa kikamilifu</string>
+    <string name="success_done">Sawa</string>
+    <string name="success_share">Shiriki Risiti</string>
+    <string name="success_transfer_successful">Muamala Umefanikiwa!</string>
+    <string name="success_recipient">Mpokeaji</string>
+    <string name="success_country">Nchi</string>
+    <string name="success_bank">Benki</string>
+    <string name="success_reference">Kumbukumbu</string>
+    <string name="success_details_intl">Tumetuma TSh %1$s kwenda kwa %2$s nchini %3$s kupitia %4$s.\nRef: %5$s</string>
+    <string name="not_available">N/A</string>
+
+    <string-array name="countries">
+        <item>Kenya</item>
+        <item>Tanzania</item>
+        <item>Uganda</item>
+        <item>Rwanda</item>
+        <item>United States</item>
+        <item>United Kingdom</item>
+        <item>Germany</item>
+        <item>United Arab Emirates</item>
+        <item>Saudi Arabia</item>
+        <item>France</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="language_names">
+        <item>English</item>
+        <item>Arabic</item>
+        <item>German</item>
+        <item>Kiswahili</item>
+    </string-array>
+    <string-array name="language_codes">
+        <item>en</item>
+        <item>ar</item>
+        <item>de</item>
+        <item>sw</item>
+    </string-array>
+    <string name="nav_home">Home</string>
+    <string name="nav_news">News</string>
+    <string name="nav_currencies">Currencies</string>
+    <string name="nav_send">Payments</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Payment Features -->
+    <string name="payment_scan">Scan &amp; Pay</string>
+    <string name="payment_request">Request</string>
+    <string name="payment_split">Split Bill</string>
+    <string name="quick_payments_title">Quick Payments</string>
+    <string name="quick_payments_subtitle">Modern solutions for your daily needs</string>
+    <string name="hub_qr_scan">Scan QR</string>
+    <string name="hub_contacts">Contacts</string>
+    <string name="hub_nearby">Nearby</string>
+    <string name="hub_recurring">Recurring</string>
+
+    <!-- Home Dashboard -->
+    <string name="home_welcome_back">Habari, Karibu!</string>
+    <string name="home_default_user">Mtumiaji</string>
+    <string name="home_balance_label">Salio Lako (TZS)</string>
+    <string name="home_services_title">Huduma Muhimu</string>
+    <string name="home_service_send">Tuma Pesa</string>
+    <string name="home_service_bill">Lipa Bili</string>
+    <string name="home_service_intl">Nje ya Nchi</string>
+    <string name="home_service_insurance">Bima</string>
+    <string name="home_offer_label">OFA YA LEO</string>
+    <string name="home_offer_title">Cashback 5%</string>
+    <string name="home_offer_desc">Kwenye miamala yote ya nje ya nchi kupitia Revolut.</string>
+    <string name="home_news_title">Habari na Matukio</string>
+    <string name="home_view_all">Zote</string>
+    <string name="currencies_title">Payments &amp; Exchange</string>
+
+    <!-- Admin Panel -->
+    <string name="admin_title">Admin Control Center</string>
+    <string name="admin_stat_users">Watumiaji</string>
+    <string name="admin_stat_tx">Miamala</string>
+    <string name="admin_stat_alerts">Tahadhari</string>
+    <string name="admin_quick_mgmt">Usimamizi wa Haraka</string>
+    <string name="admin_btn_users">Dhibiti Watumiaji</string>
+    <string name="admin_btn_logs">Kumbukumbu za Usalama</string>
+    <string name="admin_monitoring">Ufuatiliaji wa Miamala</string>
+    <string name="market_insights_title">Global Market Insights</string>
+    <string name="global_markets_title">Global Markets</string>
+    <string name="view_all_currencies">See All 50+ Global Currencies</string>
+    <string name="market_simulation_title">TZS/USD Simulation</string>
+    <string name="market_live_label">● LIVE</string>
+    <string name="market_advanced_title">Need more advanced\ncurrency tools?</string>
+    <string name="market_tool_news">Get real-time news + market updates</string>
+    <string name="market_tool_charts">View live charts, heat-maps and more!</string>
+    <string name="market_tool_tech">Use advanced technical analysis tools</string>
+    <string name="market_tool_opp">Identify valuable trading opportunities</string>
+    <string name="status_stable">Hali: Imara</string>
+    <string name="status_calm">Hali: Tulivu</string>
+    <string name="status_changing">Hali: Mabadiliko</string>
+    <string name="status_increasing">Hali: Inaongezeka</string>
+    <string name="country_usa">🇺🇸 United States</string>
+    <string name="country_tanzania">🇹🇿 Tanzania</string>
+    <string name="country_eurozone">🇪🇺 Eurozone</string>
+    <string name="country_uk">🇬🇧 United Kingdom</string>
+    <string name="country_usa_desc">Dola ya Marekani inaendelea kuwa sarafu kuu ya akiba duniani. Viwango vya sasa vimeimarika kutokana na sera za Fed.</string>
+    <string name="country_tz_desc">Shilingi ya Tanzania inaonyesha uthabiti wa hali ya juu dhidi ya sarafu za kikanda kutokana na ongezeko la mauzo ya nje.</string>
+    <string name="country_eu_desc">Euro inapitia kipindi cha mabadiliko kufuatia sera mpya za benki kuu ya Ulaya (ECB) kuhusu mfumuko wa bei.</string>
+    <string name="country_uk_desc">Pauni ya Uingereza imeanza kuimarika dhidi ya sarafu kuu kufuatia ripoti chanya za ukuaji wa uchumi wa ndani.</string>
+    <string name="login_welcome">Welcome back to Revolut World Wide</string>
+    <string name="register_tagline">Join the global finance revolution today.</string>
+    <string name="error_invalid_amount">Invalid amount</string>
+    <string name="error_insufficient_funds">Insufficient funds</string>
+    <string name="error_security_limit">Transaction exceeds security limit. Admin approval required.</string>
+    <string name="approval_requested">Approval Requested</string>
+    <string name="approval_msg">Your high-value transaction of %1$s is being reviewed. Our security team will contact you shortly.</string>
+    <string name="ok">OK</string>
+    <string name="investment_hub">Investment Hub</string>
+    <string name="vault_savings">Vault Savings</string>
+    <string name="invest_now">Invest Now</string>
+    <string name="save_now">Save Now</string>
+    <string name="security_validation">Security Validation</string>
+    <string name="invest_confirm">Confirm Investment</string>
+    <string name="vault_confirm">Confirm Savings</string>
+
+    <!-- Banking Knowledge Hub -->
+    <string name="knowledge_hub_title">Banking Knowledge Hub</string>
+    <string name="knowledge_hub_subtitle">Master your finances with our expert guides</string>
+    <string name="knowledge_cat_account">Account Management</string>
+    <string name="knowledge_cat_transfer">Money Transfer</string>
+    <string name="knowledge_cat_bills">Bill Payment</string>
+    <string name="knowledge_cat_savings">Savings &amp; Investments</string>
+    <string name="knowledge_cat_security">Security &amp; Privacy</string>
+    <string name="knowledge_cat_intl">International Transfers</string>
+
+    <string name="knowledge_desc_account">Learn how to open, manage, and optimize your bank accounts for maximum efficiency.</string>
+    <string name="knowledge_desc_transfer">Quick and secure ways to move money between accounts and to other people.</string>
+    <string name="knowledge_desc_bills">Never miss a deadline. Set up automated payments for utilities and services.</string>
+    <string name="knowledge_desc_savings">Explore different ways to grow your wealth through vaults and market investments.</string>
+    <string name="knowledge_desc_security">Best practices for keeping your financial data and transactions safe from fraud.</string>
+    <string name="knowledge_desc_intl">Understand exchange rates and global transfer protocols for seamless international banking.</string>
+
+    <string name="hub_security_title">Security &amp; Privacy</string>
+    <string name="hub_security_desc">Best practices for keeping your financial data safe from fraud.</string>
+    <string name="hub_transfer_title">Money Transfer</string>
+    <string name="hub_transfer_desc">Quick and secure ways to move money between accounts.</string>
+    <string name="hub_global_title">International Transfers</string>
+    <string name="hub_global_desc">Understand exchange rates and global transfer protocols.</string>
+
+    <string name="hub_security_full_content">To keep your account safe, always use biometric authentication, never share your OTP, and enable transaction alerts. Our 256-bit encryption ensures your data remains private and secure at all times.</string>
+    <string name="hub_transfer_full_content">You can transfer funds instantly between Revolut accounts or to external bank accounts. Use our \'Scheduled Transfers\' feature to automate your recurring payments and never miss a due date.</string>
+    <string name="hub_global_full_content">Sending money abroad is easy. We use mid-market exchange rates to ensure you get the best value. Transfers typically arrive within minutes to 2 business days depending on the destination country.</string>
+    <string name="hub_account_full_content">Manage your account settings, update your personal details, and configure security features like biometrics and two-factor authentication from the Profile section. Stay informed with real-time notifications for every transaction.</string>
+    <string name="hub_bills_full_content">Pay your utilities, government bills (LUKU, water), and more directly from your wallet. Use control numbers for government payments or pay via our integrated service providers for instant processing.</string>
+    <string name="hub_savings_full_content">Grow your wealth with our Vaults feature. Set aside spare change with \'Round-up\' or create specific goals for your savings. Our market insights help you make informed decisions about stocks and crypto investments.</string>
+    <string name="converted_to">Converted to %1$s</string>
+    <string name="salio_label">Salio: TSh %1$s</string>
+    <string name="salio_halisi_label">SALIO HALISI: TSh %1$s</string>
+    <string name="vault_emergency_fund">Emergency Fund</string>
+    <string name="vault_car_savings">New Car Savings</string>
+    <string name="vault_holiday_trip">Holiday Trip</string>
+    <string name="vault_education_fund">Education Fund</string>
+    <string name="vault_created_toast">Tengeneza Vault Mpya...</string>
+    <string name="vault_deposit_success">Pesa imewekwa kwenye Vault!</string>
+    <string name="vault_withdraw_success">Pesa imetolewa kwenye Vault!</string>
+    <string name="transaction_secured">✓ Transaction secured and recorded</string>
+    <string name="investment_hub_opening">Opening Investment Hub...</string>
+    <string name="history_opening">Opening full history...</string>
+
+    <!-- Support Chat -->
+    <string name="support_recipient_label">Recipient: %1$s</string>
+    <string name="support_amount_label">Amount: TSh %1$s</string>
+    <string name="support_status_label">Status: %1$s</string>
+    <string name="support_chat_header">Transfer Details &amp; Feedback</string>
+    <string name="support_chat_with">Chat with %1$s</string>
+    <string name="support_new_request">New Support Request</string>
+    <string name="support_help_request">Help Request</string>
+    <string name="support_msg_sent">Message sent to Admin</string>
+    <string name="support_sent_transfer">Sent Transfer</string>
+    <string name="support_received_transfer">Received Transfer</string>
+    <string name="support_to_label">To: %1$s</string>
+    <string name="support_from_label">From: %1$s</string>
+    <string name="support_you">You</string>
+    <string name="support_admin">Admin/Support</string>
+    <string name="support_completed">✓ Completed</string>
+    <string name="support_recipient_feedback">Recipient Feedback</string>
+    <string name="support_response">Support Response</string>
+    <string name="support_pending">Pending</string>
+    <string name="support_acknowledge_reply">Acknowledge/Reply</string>
+    <string name="support_feedback_for">Feedback for %1$s</string>
+    <string name="support_type_message">Type your message&#8230;</string>
+    <string name="support_send_feedback">Send Feedback</string>
+    <string name="support_feedback_sent">Feedback sent!</string>
+    <string name="support_send">Send</string>
+
+    <!-- Transaction Activity -->
+    <string name="tx_history_title">Transaction History</string>
+    <string name="tx_no_history">No recent transactions found.</string>
+    <string name="tx_history_cleared">History cleared</string>
+</resources>

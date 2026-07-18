@@ -1,0 +1,27 @@
+    private static final class Bank {
+        final String name;
+        final int drawableId;
+        final int colorId;
+
+        Bank(String name, int drawableId, int colorId) {
+            this.name = name;
+            this.drawableId = drawableId;
+            this.colorId = colorId;
+        }
+    }
+
+    private static final Bank[] ALL_BANKS = {
+            new Bank("NMB Bank", R.drawable.ic_pay_bill, R.color.bank_nmb),
+            new Bank("CRDB Bank", R.drawable.ic_pay_product, R.color.bank_crdb),
+            new Bank("EXIM Bank", R.drawable.ic_pay_flight, R.color.bank_exim),
+            new Bank("Tanzania Post Bank", R.drawable.ic_pay_hotel, R.color.primary_blue),
+            new Bank("Tanzanian Bank of Agriculture", R.drawable.ic_channel_insurance, R.color.accent_teal),
+            new Bank("Equity Bank Tanzania", R.drawable.ic_menu_hamburger, R.color.converter_accent),
+            new Bank("KCB Bank Tanzania", R.drawable.baseline_clear_all_24, R.color.bank_nmb),
+            new Bank("Stanbic Bank Tanzania", R.drawable.ic_swap_currency, R.color.bank_crdb),
+            new Bank("Barclays Bank Tanzania", R.drawable.ic_menu_hamburger, R.color.bank_exim),
+            new Bank("Azania Bank", R.drawable.ic_launcher_foreground, R.color.primary_blue),
+            new Bank("Dahabshiil", R.drawable.ic_pay_bill, R.color.converter_accent),
+            new Bank("Money Transfer Services", R.drawable.ic_channel_insurance, R.color.accent_teal),
+            new Bank("Phone / Mobile Money", R.drawable.ic_pay_product, R.color.bank_phone),
+    };
